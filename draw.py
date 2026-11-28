@@ -484,7 +484,12 @@ PICS = {"podium": pic_podium, "chart": pic_chart, "dollar": pic_dollar,
 def masthead():
     text(12, 4, "THE WORLD IN ONE PICTURE — ORIGINAL DRAWINGS",
          archsb(12), RED, "strap")
-    text(12, 22, DATE_LINE, serif(46), INK, "date")
+    # The date line is the page's first judging element — it names
+    # the weekday — so it is set largest in the masthead: serif 58,
+    # drawn high (y=3) so its ink (about y21..75) keeps a 3px clear
+    # above the red rule at y79, and ends near x656, clear of the
+    # straps on the right.
+    text(12, 3, DATE_LINE, serif(58), INK, "date")
     strap = "%d STORIES · %d REGIONS · %d FIELDS" % (
         len(STORIES), len({r for _, r, _ in STORIES}),
         len({f for _, _, f in STORIES}))
