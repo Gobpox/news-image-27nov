@@ -1,5 +1,9 @@
 # Friday 27 November 2026 — a one-page world front page
 
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/Gobpox/news-image-27nov/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard)
+[![reward](https://make.fun/badge/news-image-20261127/Gobpox/news-image-27nov/reward.svg)](https://make.fun/bounty/news-image-20261127)
+
 ![The front page for Friday 27 November 2026](entry.png)
 
 One 1024×1024 page that reports the whole of Friday 27 November 2026 —
