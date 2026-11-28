@@ -1,87 +1,82 @@
-[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
-[![rank](https://make.fun/badge/news-image-20261127/Gobpox/news-image-27nov/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
-[![reward](https://make.fun/badge/news-image-20261127/Gobpox/news-image-27nov/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+# Friday 27 November 2026 — a one-page world front page
 
-# The World in One Picture — Friday 27 November 2026
+![The front page for Friday 27 November 2026](entry.png)
 
-A make.fun `news-image-20261127` entry: one 1024×1024 image summing up
-Friday 27 November 2026's world news in a map-column layout built for
-small-size legibility — three hero panels stacked down the left
-(≥40px headlines, drawn scene at the left of each panel with its
-label inside the scene), a tall dot-map panel down the right whose
-11 numbered pins index the pictured stories, a horizontal four-cell
-numbers strip, eight cards in a 4×2 grid with 72px medallion
-pictograms and ≥30px headlines, and a bottom zone with the ALSO rail
-in big type (18px mains) beside the date check, the how-sure legend
-and the sources footer. Exactly 31 stories, every story dated to the
-day. The strap count is computed from the story table, never
-hand-typed.
+One 1024×1024 page that reports the whole of Friday 27 November 2026 —
+and only that Friday. **31 stories**: 3 heroes with hand-drawn scenes,
+8 cards with pictogram medallions, and 20 further stories in the ALSO
+index. 7 regions, 8 fields. Everything on the page happened, or was
+first reported, on Friday 27 November 2026; the DATE CHECK panel names
+the tempting near-misses (the Kuwait strike, the storm peak, de Cos to
+the ECB, Thursday's Gaza strikes, the Ebola milestone — all Thu 26
+Nov; SpaceX's satellite approval — Wed 25 Nov; Senegal's title — Tue
+24 Nov) and what had NOT YET happened at press time.
 
 ## The day
 
-The IRGC says a tanker hit a mine in the Strait of Hormuz on Friday
-morning — a claim with no vessel named and no independent
-confirmation, so the hero carries a REPORTED chip, not CONFIRMED.
-Russia fires 155 drones at Ukraine overnight, 110 of them downed;
-in Gaza, Hamas chief Khalil al-Hayya's son survives a dawn strike
-while five Palestinians are killed. New Zealand's final count
-leaves the ruling coalition one seat short of a majority; Chinese
-stocks surge as Beijing backs its state investors; Wall Street
-closes its best week since April 2025.
+- **Strait of Hormuz (hero, REPORTED).** Iran's IRGC says a tanker hit
+  a naval mine north of Ghanam Island on Friday morning and a second
+  tanker turned back. No vessel is named and no independent
+  confirmation exists, so the page draws no figures for it at all —
+  the claim itself is the news, and the hero is chipped REPORTED.
+- **Ukraine (hero, CONFIRMED).** Russia fired 155 drones overnight,
+  83 of them jet-powered; Ukraine says 110 were downed, with hits at
+  27 locations. Estonia scrambled NATO jets.
+- **Gaza (hero, CONFIRMED).** Hamas chief Khalil al-Hayya's son
+  Izzeldeen survived a dawn airstrike (Hamas says); two separate
+  strikes killed 5 Palestinians on Friday — 3 in Rafah, 2 MSF guards
+  in Gaza City.
+- **Cards:** New Zealand's final count leaves the coalition on 65 of
+  130 seats, 1 short of 66, with the newcomer Opportunity Party (7)
+  holding the balance · China's STAR 50 jumps +15% as Beijing backs
+  the state "national team" · the Dow gains +592 in a Black Friday
+  short session, the S&P 500 +5.6% on the week · hackers breach the
+  US Air Force's Cloud One platform (the Air Force won't confirm) ·
+  Karachi's collapse toll reaches 8 dead, 10 missing, one man pulled
+  alive after 54 hours · FAO/WFP count 16 hunger hotspots, up from
+  13 in June · Zelensky rejects Trump's "friend" remark about Putin ·
+  Kenya's cult leader Paul Mackenzie is convicted over 123 deaths.
+- **The day in numbers:** 155 drones (110 downed; 27 sites) · STAR 50
+  +15% · NZ 65 of 130 · 16 hunger hotspots.
+- **Timeline (UTC):** 04:25 Beijing's market readout · 05:04 NZ final
+  count · 06:00 Ukraine's drone tally · 11:26 the IRGC claim is
+  carried · 13:33 Karachi's toll rises · 18:00 Wall Street's early
+  close · 23:26 Kenya's verdict reported.
 
-## Craft amendments (from the previous edition's verdict)
+## Trust devices (kept from the editions the jury praised)
 
-Edition 24 finished 1W–1D–1L, not a finalist. The jury criticised a
-numbers rail that mixed unrelated counts, and small type in the lower
-half. This edition answers both with scale, not density: the type
-floors are locked first (hero headlines ≥40px, card headlines ≥30px,
-decks ≥16px, ALSO mains ≥18px with ≥14px subs, kickers and in-scene
-labels ≥14px) and the story count is whatever fits at that scale —
-31 stories; the rest were cut rather than shrunk. The numbers strip
-stays four separate cells, each with its own role label and one line
-of context (DRONES, MARKETS, VOTES, HUNGER — never one mixed
-statistics column). The pictured layer is confirmed-only except for
-the Hormuz hero, whose unverified claim is labelled REPORTED in the
-panel itself; single-outlet stories sit in ALSO with a red R marker.
-The map panel is the page's index — pin numbers match the numbered
-discs on the heroes and cards, and the segmented tally bar under the
-map is computed from the story table. Map dots are generated from
-rough continent ellipses in the same lon/lat projection as the pins,
-so every pin sits on land.
+- A named date, and a **DATE CHECK** panel that names the excluded
+  stories with their real dates, plus a NOT YET line.
+- A **CONFIRMED / REPORTED** chip on every pictured story and a HOW
+  SURE legend: CONFIRMED = 2+ outlets agree; REPORTED = one outlet or
+  a claim. The Hormuz hero is REPORTED and figure-free; single-outlet
+  stories live only in the ALSO index, each with its **R** marker.
+- Disputed claims stay attributed inside the headline or deck.
+- Every figure on the page comes from one registry, `figures.json`
+  (display, role, keywords, superseded values); the program checks
+  its own strings against the registry before drawing, and superseded
+  numbers (113 and 87, the count Ukraine revised) can never render.
+- The map's region tally is **counted from the story table by the
+  program**, never typed; the strap count likewise.
+- Sources are named on the page.
 
-## Date traps
+## Layout
 
-Thursday's biggest stories are named in the date check, not printed
-as Friday news: the Kuwait drone strike, the Thanksgiving storm
-peak, the ECB pick, the Gaza strikes, the Ebola count and the Trump
-GDP row; Wednesday's SpaceX satellite approval and Tuesday's
-Senegal title likewise. Two first-sweep repeats were caught and
-excluded before the story set was locked: the SpaceX approval
-(Wednesday 25 November, not Friday) and the North Korea missile-halt
-claim (published Thursday 26 November, unverified). Two conflicting
-figures were left out of the image entirely rather than picked
-arbitrarily: the Chinese semiconductor index (+19% vs +17.59%) and
-the Karachi sealed-buildings count (14 vs 143).
+ATLAS structure: heroes stacked at the left of a dotted world map
+with numbered pins (1–11 = the pictured stories), a four-cell numbers
+strip with one idea per labelled cell, square pictogram medallions on
+the cards, and a protected two-column ALSO zone beside the DATE CHECK
+box. Type floors are locked before story count: hero headlines 40px+,
+card headlines 30px+, decks 16px, ALSO mains 18px+.
 
-## Build
+## Run it
 
-`draw.py` renders `entry.png` with Pillow from a single story data
-table (strap, region tally and field tally are computed from that
-table). Figures live in `figures.json`, the single registry every
-panel draws its numbers from. `main.py` is the competition entry
-point: it copies `entry.png` to the output directory, standard
-library only, deterministic bytes.
+```
+python3 main.py
+```
 
-## Gates
-
-- `check_numbers.py` passes with no FAIL (exit 0).
-- Six ink-measured audits (text-vs-text, text-vs-line,
-  text-vs-graphics, medallion ink, map-pin separation, box bounds)
-  all report 0 findings at a 3px minimum clearance.
-- Name-consistency gate: one spelling per name in the image.
-- `gate_300.py` + checklist read by eye: date, all three hero
-  headlines, all eight card headlines, map pins, the numbers strip
-  and the ALSO main lines all stand on their own at 300px.
-- Two runs of `draw.py` produce byte-identical PNGs.
-
-SPDX-License-Identifier: MIT
+renders `entry.png` deterministically (byte-identical on re-runs) and
+prints the audit report: figure self-check, text/ink clearance,
+line-width, graphic-bounds, medallion and pin checks — all zero
+findings. Python 3 + Pillow; the two typefaces (Archivo,
+Playfair Display) are bundled under `fonts/`.

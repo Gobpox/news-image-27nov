@@ -1,27 +1,23 @@
-# SPDX-License-Identifier: MIT
-"""Competition entry point: copy entry.png to the output directory.
+#!/usr/bin/env python3
+"""Entry point for the news-image-20261127 entry.
 
-Standard library only. Verifies the copy is byte-identical to the
-repository image (SHA-256) before reporting success.
+Running this file builds the front page: it executes draw.py, which
+renders entry.png (1024x1024) and prints its audit report. The data
+of record for every figure on the page is figures.json; draw.py
+checks its own strings against that registry before drawing.
 """
 import hashlib
-import os
-import shutil
-from pathlib import Path
+import pathlib
+import runpy
 
-HERE = Path(__file__).resolve().parent
+HERE = pathlib.Path(__file__).resolve().parent
 
 
 def main():
-    src = HERE / "entry.png"
-    out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
-    out_dir.mkdir(parents=True, exist_ok=True)
-    dst = out_dir / "entry.png"
-    shutil.copyfile(src, dst)
-    h_src = hashlib.sha256(src.read_bytes()).hexdigest()
-    h_dst = hashlib.sha256(dst.read_bytes()).hexdigest()
-    assert h_src == h_dst, "copy differs from source"
-    print(f"entry.png -> {dst} sha256={h_dst} bytes={dst.stat().st_size}")
+    namespace = runpy.run_path(str(HERE / "draw.py"), run_name="__main__")
+    digest = hashlib.sha256((HERE / "entry.png").read_bytes()).hexdigest()
+    print(f"ENTRY-PNG-SHA256 {digest}")
+    return namespace
 
 
 if __name__ == "__main__":
